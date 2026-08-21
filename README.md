@@ -49,3 +49,14 @@
 3.  좌측에서 원하는 모듈을 선택하고 파라미터를 입력한 뒤 `Generate Code` 버튼을 눌러 코드를 생성합니다.
 4.  우측 상단의 `Copy to Clipboard` 버튼을 눌러 코드를 복사하거나, **`Simulate`** 버튼을 눌러 생성된 RTL의 타이밍 파형(Waveform)을 즉시 확인해보세요.
 5.  **설정(Settings)** 탭에서 Gemini API Key를 입력해 두시면 AI 시뮬레이터와 AI 챗 어시스턴트를 제한 없이 무료로 사용하실 수 있습니다. (API Key는 브라우저 내부 스토리지에만 안전하게 저장됩니다.)
+
+---
+
+## ☁️ Streamlit 배포 가이드 (Deployment)
+
+이 프로젝트는 기본적으로 정적(Static) 사이트지만, **Streamlit Community Cloud**에 손쉽게 배포할 수 있도록 Python 래퍼(Wrapper) 코드가 포함되어 있습니다.
+
+1. 이 저장소를 본인의 GitHub 계정으로 Fork(또는 Push) 합니다.
+2. [Streamlit Community Cloud](https://share.streamlit.io/)에 접속하여 GitHub 계정으로 로그인합니다.
+3. `New app` 버튼을 누르고, 본 저장소를 선택한 뒤 메인 파일(Main file path)을 **`streamlit_app.py`**로 지정합니다.
+4. `Deploy` 버튼을 누르면 끝! `streamlit_app.py`가 자동으로 HTML/CSS/JS 파일을 조립하여 웹에 띄워줍니다.
